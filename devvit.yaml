@@ -1,0 +1,24 @@
+name: neuromon-galactic-frontier
+version: 1.0.0
+description: NeuroMon Galactic Frontier - A creature collection and battle game for Reddit
+author: NeuroMon Team
+
+# App permissions
+permissions:
+  - redis
+
+# App settings
+settings:
+  - name: gameVersion
+    type: string
+    default: "1.0.0"
+    description: Current game version
+  
+  - name: maxPlayersPerBattle
+    type: number
+    default: 2
+    description: Maximum players per battle
+
+# Redis configuration
+redis:
+  useRedis: true
